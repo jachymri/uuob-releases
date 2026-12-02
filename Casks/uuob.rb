@@ -1,6 +1,6 @@
 cask "uuob" do
-  version "0.5.2"
-  sha256 "5901c80912c5e81b50c54b7c6fe162f30d039ae352eed4b2325dbccbac797c50"
+  version "0.5.3"
+  sha256 "bfdad48447cd63d215e715a14c34d45c7c49633e5d6ef9e4d4d6068fac1e333f"
 
   url "https://github.com/jachymri/uuob-releases/releases/download/uuob-v#{version}/UUOB-#{version}-mac.dmg"
   name "UUOB"

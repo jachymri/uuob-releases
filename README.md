@@ -9,7 +9,7 @@ All of it is open source: [github.com/UUOB](https://github.com/UUOB).
 | App | Version | Android | Mac |
 | --- | --- | --- | --- |
 | **UUOB** | 0.5.4 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.4/UUOB-0.5.4-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.4/UUOB-0.5.4-mac.dmg) |
-| **Tasks** | 0.5.3 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.3/Tasks-0.5.3-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.3/Tasks-0.5.3-mac.dmg) |
+| **Tasks** | 0.5.4 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.4/Tasks-0.5.4-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.4/Tasks-0.5.4-mac.dmg) |
 | **Calendar** | 0.5.4 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.4/Calendar-0.5.4-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.4/Calendar-0.5.4-mac.dmg) |
 | **Photos** | 0.5.3 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.3/Photos-0.5.3-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.3/Photos-0.5.3-mac.dmg) |
 

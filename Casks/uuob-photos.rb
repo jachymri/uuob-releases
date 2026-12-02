@@ -1,6 +1,6 @@
 cask "uuob-photos" do
-  version "0.5.3"
-  sha256 "b1baed881ff27b913fcbea5b956d009ca45ba8c857f67bf5f98693b0a9172e30"
+  version "0.5.4"
+  sha256 "f4d9840ec4d441ae786faf712b21f3bc159a21dde685e4363d0a0e87ff1c3656"
 
   url "https://github.com/jachymri/uuob-releases/releases/download/photos-v#{version}/Photos-#{version}-mac.dmg"
   name "Photos"

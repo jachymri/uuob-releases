@@ -1,14 +1,14 @@
 {
-  "version": "0.5.4",
-  "pub_date": "2026-12-02T00:55:47Z",
+  "version": "0.5.5",
+  "pub_date": "2026-12-10T02:34:46Z",
   "platforms": {
     "android-aarch64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.4/Calendar-0.5.4-arm64.apk",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1dkT0lDSHRFM3cvZ1dBUVVlZ0xKQ1VnczNzckkxTTBmMDUxdFZGYVh5NlF0dEdpSW5QSkpUTnN4bENOSTdDcmpvT0ZpZWEydnAwY2ZqK1RnSjB1ZndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcyOTIyCWZpbGU6Q2FsZW5kYXItMC41LjQtYXJtNjQuYXBrCkl2QnFmMHJDWDl5K3VBSGFyYjFSRHJNWHFZQnZ3SXNNY1RlOWgyODZrT1lDSDhJSXZPZE00S2tjNUhudVVaUmJLdGkxK3p6YkttblNEVndndFVFUUNBPT0K"
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.5/Calendar-0.5.5-arm64.apk",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2RxblhvMU9YblJiOWNSMFQ4YTBMUlc5OFM0NytpMkxxWEkrNjlrNFF6TDU4MXNXLy84MXpoOHdQbGFiS2ZNamFQeFVMR1dNREN2bDVCeEU1Ly9oUmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODcwMDYwCWZpbGU6Q2FsZW5kYXItMC41LjUtYXJtNjQuYXBrClZrR2ZkalVsTW1xRkV2Q1VoZ29EZEVHczFNQnN4UVpCNW9vQmNFcGhreXpiUlZScTFTZ096YkNqT2FDWlRIOG40TEh6M3QvZW1XQ25mRmtDcG52Y0NRPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.4/Calendar-0.5.4-mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1IrN1p4TVc2aWtSVjBxMVBFeVpYSkJ2cFFyNHFWaEJIMDJabnJ4dHExQTJ4anRJQjdUYXR3bWpCdERhRzJQUXY1clVZMTBFdUxGaFBNNGhlRHQ1NGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcyOTMyCWZpbGU6Q2FsZW5kYXItMC41LjQtbWFjLmFwcC50YXIuZ3oKblUwdUM4SUNxRUdqVzVOa09ONk1ONkdtRG9YOEtCL2FrTDlWcEVyZ3BTTnYwcHhqTlpqMUViYWQvc0dNZmRyV2kzQVdDbTBKNlN5WktxVG00ZmNKQlE9PQo="
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.5/Calendar-0.5.5-mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2NtMFhzMjd5ejh5eHVObk8zeUpCbmZTU093TS9tU1FhdXlmVDlWOEpBQlkvbi8vWFhQdDlkQXNzblB1dW5TNVkzeFVQcnlpYkh0THZuWEVvSDFveUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODcwMDcwCWZpbGU6Q2FsZW5kYXItMC41LjUtbWFjLmFwcC50YXIuZ3oKQThpYlBXQUdVYTdwR0h1OGZEdmxmZlhYZUdHTzlLKzFYT1o2eHpTRG1vcmh6Y0lzLzFnUk9ibnc4bHJtT0xRek9Fc3p2anZnVDI3MEJFNkY1T2pJQ0E9PQo="
     }
   }
 }

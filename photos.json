@@ -1,14 +1,14 @@
 {
-  "version": "0.5.4",
-  "pub_date": "2026-12-02T02:25:19Z",
+  "version": "0.5.5",
+  "pub_date": "2026-12-10T02:47:24Z",
   "platforms": {
     "android-aarch64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.4/Photos-0.5.4-arm64.apk",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1JtTHFDVzMzSnllZkZEZnZBc1g4Zmt4VG9Lb00zS1ZGU0gyNnJWL2daTXJmOEl6Y3RDeDBBOWZpZHJCUU9EVzMzRjNlVzFwQnRaUEhrNzAyUEJjR2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTc3NjQ1CWZpbGU6UGhvdG9zLTAuNS40LWFybTY0LmFwawp2UlRhaDJoMjRIRkh2QXYvTXp2a2lrZ1A2S1g1YXlCZDdFZUZ3cUJuQW42K294dklTbDB2VEUxbWtIbzRIR3hIQ0k5M3hvSHlGaDRPR2ZLbitQZjZBUT09Cg=="
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.5/Photos-0.5.5-arm64.apk",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2Y1MUNKekFmWXd2U2F3L01SalJDdWVYRkMyVWphMGJuMGNFSkRtcGU3VzNjbkd6cklXcUxtY3NpbGV0ZlkwNVNjaEoza0VScGE5djNrR05lQWJ6dHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODcwODIwCWZpbGU6UGhvdG9zLTAuNS41LWFybTY0LmFwawpvTDEwZFBaMUV1KzVnMTFoOE8ydE14VTJaQlNubTZJTFdudXJWaUtYRDlOSG9TdFd1TG1pZXB2Y2FvamkvS3N4eHBWaGlEeHNweFJMV1ZEbW54eTdEZz09Cg=="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.4/Photos-0.5.4-mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2V4dVFoZjNzc1JCeXpYaTFLQkxHS2F4WXNXcjdJYVlhbVBYd2NOYWtHY3p5VkdxczB2UlI1YVRpK1pvMG1ramJLVUc3RXNvdzFVa0xZS1JEcFRQVXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTc4MzAzCWZpbGU6UGhvdG9zLTAuNS40LW1hYy5hcHAudGFyLmd6CmdmRDIwNlNEVkVvNmlZbTlaZDE3Zk1jbDJKLzdIMVEycklxVW4rWEJPOE43c05XUUhKbzlvYjV3YmR3NS9RU09YUTF5RENMM2VLM0ExdTIyUURiOUNnPT0K"
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.5/Photos-0.5.5-mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1R0Y3dJazh3aHF6bC9od1ZHWFVkdWVrVHJETjdNZ01aVys3Q0MyOThzOEdwTVEzMW9wbG1IUFN3ZWl2T3BHNU9hVHBOZ1JxZjZ2UUlXM2pQeUdNOEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODcwODI4CWZpbGU6UGhvdG9zLTAuNS41LW1hYy5hcHAudGFyLmd6ClUrM3RvbDVhOVRXSnFQVnlQUkFnUUJDcVREamZWQmgzL3o2YXplREpsL2EycDZvbzR3Z3BoSU9Yamtpc29RM0xhbXVYR0hrS1FHbUFPcUR1RjNOOUFnPT0K"
     }
   }
 }

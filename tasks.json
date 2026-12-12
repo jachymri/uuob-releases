@@ -1,14 +1,14 @@
 {
-  "version": "0.5.5",
-  "pub_date": "2026-12-10T02:41:17Z",
+  "version": "0.5.6",
+  "pub_date": "2026-12-12T04:30:58Z",
   "platforms": {
     "android-aarch64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.5/Tasks-0.5.5-arm64.apk",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2J6QkpFTHBoanVtT3dMMy9pendUWVlmK2ZyWXZRTFZZK2s2N0JzeUFxUzFIY2R1U0N5NmdMM1pQdFhqUW8xaFFsL3ZITTNjclJXeGxuaFp4NTBWTmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODcwNDQwCWZpbGU6VGFza3MtMC41LjUtYXJtNjQuYXBrCjlXQ3FIek5YQk95Q0hPSlY0aktCNktFaGd3ekhUaWNjdFpTaXhmbUdQTElRZ3RGZTB5emFDVytuSXJBS3V1U0VYL0c2aCt6WXNtTHRFK3FSa2x4VkNBPT0K"
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.6/Tasks-0.5.6-arm64.apk",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2FCZDhsNFdMczFvOTBnMHFtVk9hQXBmRjZSenZpdG00bFlvRks5dmFyODR6LzBSbGNpVTBMREFJZ3c1Q2JqVFp5aVFPd1hEOHZ1SVV0K1B3cXVXdVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQ5ODM0CWZpbGU6VGFza3MtMC41LjYtYXJtNjQuYXBrCjJIcmxoL0YyODEwbEc3bkhmMVBBV3ByOTFwaCtzZHNQaVJGVWp3MG9zVm9XZlpsMU5pMDh1eWxSZFhNMWE4bjVNR1UxaDUvWWttQ0g0Sy9iYXFDSERRPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.5/Tasks-0.5.5-mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1IxVXYrVDRRUENCQTJoR1RpSUQzN0psNW5iMFJBUHpxdUV2NmtBV0g5UmxyUWRkeVIyNEJwZ0xiZVZmcHpqaUY4Slk3TEtpUHZPUmlnVXljcmQvbUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODcwNDYyCWZpbGU6VGFza3MtMC41LjUtbWFjLmFwcC50YXIuZ3oKemU4VFJXQUkzU29mRmtXT2JDbG5FUlFBOENZQWZDbHJHQkE1L0diWFkzOUFmSWlrVlBWNnZiYVM1WkZuZmdRSFhHOU1MRkpZb1Z6S1VaVTMzWGxFQUE9PQo="
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.6/Tasks-0.5.6-mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1JQZ3pOYkhLaWZ2eTRIUU8rcFNSQko2VnRhVnlwN1g0RWUrUVdpZExoc3VqaDdXVjBNdmtlRDNQdUttbzcwK29yYXVpZHh1S3BIQlI3Rjd1UHlrU3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQ5ODQyCWZpbGU6VGFza3MtMC41LjYtbWFjLmFwcC50YXIuZ3oKeFQ1aVlEdUtvVE5TTUNoMUZyNkFOcEhqNUFUNkNTYUhONTRzT0NKMmZaQllnRXJDeTEvVldwWkxiQVpTUEF3RVJ6dW13Sk5QY3hIU3g0U2dnaC9JRGc9PQo="
     }
   }
 }

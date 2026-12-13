@@ -1,6 +1,6 @@
 cask "uuob-calendar" do
-  version "0.5.6"
-  sha256 "82325435c8de29475bbd6d5c8c769a7a7ee41283265931c4a6396b84a64375d1"
+  version "0.5.7"
+  sha256 "4719d7073043ce3b18f9195a08d5ab94903cfbea7c9791d10c25f4ce121d10aa"
 
   url "https://github.com/jachymri/uuob-releases/releases/download/calendar-v#{version}/Calendar-#{version}-mac.dmg"
   name "Calendar"

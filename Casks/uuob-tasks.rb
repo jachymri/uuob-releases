@@ -1,6 +1,6 @@
 cask "uuob-tasks" do
-  version "0.5.8"
-  sha256 "3e245e8e099b0e39e8efee4d583f3af605c08671aa50e1f415df3967ac4b92e9"
+  version "0.5.9"
+  sha256 "5ee237d7a59c87e46b4d0b2c82b13d1c62cfe64f3fdbd86d390f088cd9f63e78"
 
   url "https://github.com/jachymri/uuob-releases/releases/download/tasks-v#{version}/Tasks-#{version}-mac.dmg"
   name "Tasks"

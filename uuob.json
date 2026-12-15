@@ -1,22 +1,22 @@
 {
-  "version": "0.5.8",
-  "pub_date": "2026-12-15T01:15:36Z",
+  "version": "0.5.9",
+  "pub_date": "2026-12-15T03:33:49Z",
   "platforms": {
     "android-aarch64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.8/UUOB-0.5.8-arm64.apk",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1NEOERZVExaY3owbFNQcUlJV1JQKytVemdSd3M4cUZ3dVNPdGZQZ2hneHRaWkVTUVovN0pVbFZtV1h2SlpsMFQ5R0V2R2tsdThIT0Q4SjcxY1pPbWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk2NTYwCWZpbGU6VVVPQi0wLjUuOC1hcm02NC5hcGsKbnVyNGZYRWJubnZ1K0dRWEY0Uk5KbjFETHg1S05meHBLbTRIeitpN014SmlzQ3B4cHRwajdoWnpEeHhrUy9yZGxJNVJ6UUl0S2ZIR0NTSCtmdUVEQ3c9PQo="
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.9/UUOB-0.5.9-arm64.apk",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2ZlMmZoNzNvM2RXbmdzSzF4NTVNVVZ2ZzVnVmp4QXM2T0hzTXFHNGt6R0F0SURtTUwzd05Hdm5ta1NDaURIeWtBbDQ1SzJ2VjNEZG5HNkhrdHJtSUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA1MzMzCWZpbGU6VVVPQi0wLjUuOS1hcm02NC5hcGsKRTBiRGxFUTA2T3FSUmo4cDVxUkhVSmlGSW16NjVPenZBME1objRmSHdxenEzQnhoTFRIZXN2NlB6Y1F3NUNPcFZhTHd2T2tZY1dFN3ZRK2tLR1FkQVE9PQo="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.8/UUOB-0.5.8-mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1VkWktRU2tWWWl1N3ozN0lRQnpoaEoxQ1FZOEhLODBiaHpCSVNybE84MFdid0dYdHhBNmFkZ0k4QjJBOVFVbllMWmRFeTRlYTU5MEEybU41SjlZd2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk3MjM5CWZpbGU6VVVPQi0wLjUuOC1tYWMuYXBwLnRhci5negpMMURRNnpSb1FCSTJ3bzRqNjcxemd5c1FIcXdYQ0Z3ZTYrcmJzMzMvSjFTbXJZRDFmUXNlSlBGd3dGUnNCM3hWUUxyNTMzWGtodVU2OCtIRC9xdVVDUT09Cg=="
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.9/UUOB-0.5.9-mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1VuVUo4VndnL0c2YXJSUHo5T1ZBZ2dZeU5mNm5XcHBGQmprS05pOWs0Z0tFbTNxeFhtc21ybGFEcmduVHF6TXR1TEpuSGtTdDFZSWh1Ynh4d1R6Mmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA1NTg5CWZpbGU6VVVPQi0wLjUuOS1tYWMuYXBwLnRhci5negpRSGYwYWFKUUhxQ3E4anlwOFlOam10TmFOZXgzaXNzWjNtV1lmZ3VGbldOY2tzYW9sOTF3UzQrNmR0OUUzSUtEeVFVZWJLb01KU3ZtR2RPWXh2ZW5CQT09Cg=="
     },
     "linux-aarch64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.8/uuob-0.5.8-linux-arm64",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1Fmc3V3LzRBdUFjWkFBTW5yRFhmK0NUaDkyUnNWTldVOUU3VXlKazJwRlltNVZ4Rm1XdDNrRXczOHJyWWJEMVk2Y09WZGo4K2c5RWlwL0sybzJzVlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk3MjUwCWZpbGU6dXVvYi0wLjUuOC1saW51eC1hcm02NApoQi9OUDYrVjB4eGJYNHRqN0VEYUhxZ3FVb3BGMFZGd3VqSUkyeVJXVHZET1c3VDBmRzVPWldrVHBoRURUSGtNNjRVaTBrQVlhUFZmUHlvZUhWVUREZz09Cg=="
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.9/uuob-0.5.9-linux-arm64",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2ZYNVo4aU9ZZWh4M2hpakJsK2dtSFZiMHVueUZaTjhmODVCOW5SVXJ3SjcyeDlQeE9uSUN0cEdodDBBaVk2NmV4OGh6UWJHRk5oWjhwSzJlQitZRWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA1NTk2CWZpbGU6dXVvYi0wLjUuOS1saW51eC1hcm02NAo4TEFSK2JrYzdac2RyMHl1aFl1Um9UYlVHM0tNU1ZEOVBTblpONHN0aDBSQXJYdStWOGNtMVhVUE9EQkU1Q1pIQWtnZE96YU5MbzhwRUR1WWxINUZCUT09Cg=="
     },
     "linux-x86_64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.8/uuob-0.5.8-linux-amd64",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2JZZk42d0NYYkp6Z2lMM21EdzArVk1rZVFlQmY0WnFVdEhaNXhqUjFyV0JqalpiNktwdHcyWWcwRjByRmtHcXJ6WWhHbkp5RFlBZE9vcjFKZXJPVWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk3Mjg5CWZpbGU6dXVvYi0wLjUuOC1saW51eC1hbWQ2NApqMmk2eTBmY3pCZFRTNnJiY2gxYnY3OGFoM1BiOWxyaDVWTzFFVWxyQTV2ZEpHb1RqTkd3bzRsZzM5UDRLcXVzRkVGVEM2L2dIVEtNTGk0aGJkNU5Bdz09Cg=="
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.9/uuob-0.5.9-linux-amd64",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1Z4UUdUZFFWcHhueVZHUUF2NDEvc05GbWJQbzE1YlppMEgva2dxcXZNUWs3ZmQ3NGxtRDdBdk44bytYdUtJdHpHYVhsYmxwdzIrNTc0YzczSW5KT1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA1NjAyCWZpbGU6dXVvYi0wLjUuOS1saW51eC1hbWQ2NApJU0szSFlRRDZWTWF6cUNGakJ4WEdNWlJROU1jVGN6Qy9VOFd6OGxKZkhidmx4OTFYdUxFMHpJd3N1WjRqSDB3OHlZZXJIdkN5WnIvRzh4S05FaTZBdz09Cg=="
     }
   }
 }

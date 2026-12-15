@@ -8,7 +8,7 @@ All of it is open source: [github.com/UUOB](https://github.com/UUOB).
 
 | App | Version | Android | Mac |
 | --- | --- | --- | --- |
-| **UUOB** | 0.5.7 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.7/UUOB-0.5.7-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.7/UUOB-0.5.7-mac.dmg) |
+| **UUOB** | 0.5.8 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.8/UUOB-0.5.8-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.8/UUOB-0.5.8-mac.dmg) |
 | **Tasks** | 0.5.7 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.7/Tasks-0.5.7-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.7/Tasks-0.5.7-mac.dmg) |
 | **Calendar** | 0.5.7 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.7/Calendar-0.5.7-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.7/Calendar-0.5.7-mac.dmg) |
 | **Photos** | 0.5.7 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.7/Photos-0.5.7-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.7/Photos-0.5.7-mac.dmg) |
@@ -58,8 +58,8 @@ uuob keep on
 uuob autostart on|off    # start by itself when the computer turns on, or only with `uuob run`
 ```
 
-`uuob help` lists the other commands. The program by itself: [ARM (Raspberry Pi)](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.7/uuob-0.5.7-linux-arm64),
-[Intel/AMD](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.7/uuob-0.5.7-linux-amd64).
+`uuob help` lists the other commands. The program by itself: [ARM (Raspberry Pi)](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.8/uuob-0.5.8-linux-arm64),
+[Intel/AMD](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.8/uuob-0.5.8-linux-amd64).
 
 ## Updating
 

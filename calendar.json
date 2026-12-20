@@ -1,14 +1,14 @@
 {
-  "version": "0.5.10",
-  "pub_date": "2026-12-16T19:17:47Z",
+  "version": "0.5.11",
+  "pub_date": "2026-12-20T23:09:36Z",
   "platforms": {
     "android-aarch64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.10/Calendar-0.5.10-arm64.apk",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2ZvK2ZYcHBMbmcrUGpzcFRQaW5CSmZIaFRsczVZajM2UThCMVdqVWp5YXlEWnVGZVNVNG1NYnUrV3BrTmZoYnJ6eGUvNXljY2FkM0dPaWVMUVZPYlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ4NDIyCWZpbGU6Q2FsZW5kYXItMC41LjEwLWFybTY0LmFwawptVGl0MkdPcm1sdjc5WER0a0x5ZzlIN0FpenJnTTZKeXhrdEF0ZFpMMDlhb3Rpc1d1RDQvQlF4VTNoeXRGQ3BTZFZNNE9UM2hJZHpTdVdqWVFkWnZEZz09Cg=="
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.11/Calendar-0.5.11-arm64.apk",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2RnV2prZmQrazVGRDg4L2N4ajFrTGtvTXpZQnI1ZjBnOTA5Rlg4bE1pZ3Y0Y0JNSTc1ZnpnSHlVQXVpbW4yamtwdkpZZUNmd051UmpyUnFUUHNaZVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA4MTUyCWZpbGU6Q2FsZW5kYXItMC41LjExLWFybTY0LmFwawpJR3c1RG5tS3ZVSHZYRWtMM0pWSVhYd2l1akg3M0V0TUFDVkl0aTlTOWNLeW03NkRocUd1YkdQcVdQb2NYLzEvS3FiY2dYWlIvNEw2NGdqaE93eVdDUT09Cg=="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.10/Calendar-0.5.10-mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1h0QnRQc1A0aDdCNXFkYjNoeU1ROGdFOXZUUUo4LzZDYzJJYkpxaHMvZUhRZCtHL0wyNDdyV3pSUEJ1Z2RyMXp4a2ZCM29ZSktqRWZsUDZvRVNINUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ4NjUxCWZpbGU6Q2FsZW5kYXItMC41LjEwLW1hYy5hcHAudGFyLmd6CmMyOS9sWGR0bnJrS3JzMkNVQ3E2WGdWaFdBVDZVR1RDVlMzTFd0TDVhYVQ1OTJ5SUo1L2plYkUzT0ZKVDRkVmZUNmxnMFF0Y3lvbjdxS1JyaEFaa0RnPT0K"
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.11/Calendar-0.5.11-mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1VEbTJpR3UwMFNZQVg3YU42eFJTOU1NZHlTdkZ6ZDVnV1BBbWE0S1VjNlFPRmtpRTF1VDM5MU5sRDUxNzZpZGZmeDUzUS9RaXZJTHd6dVdISUNoM3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA4MTYwCWZpbGU6Q2FsZW5kYXItMC41LjExLW1hYy5hcHAudGFyLmd6Cm9jcFplbUE2OFRqWVpraG1GeS9JNjhvaFU5RTBJWU96WEZMbU1mTnpGVWJubXdIWkJaNnExSzVCOE9PV3JMR3dhWHdEWlR6SG9mZDlDUWd5U0diTEJnPT0K"
     }
   }
 }

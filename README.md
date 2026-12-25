@@ -6,12 +6,12 @@ Calendar and Photos are apps that use it.
 
 All of it is open source: [github.com/UUOB](https://github.com/UUOB).
 
-| App | Version | Android | Mac |
-| --- | --- | --- | --- |
-| **UUOB** | 0.5.9 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.9/UUOB-0.5.9-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.9/UUOB-0.5.9-mac.dmg) |
-| **Tasks** | 0.5.9 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.9/Tasks-0.5.9-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.9/Tasks-0.5.9-mac.dmg) |
-| **Calendar** | 0.5.12 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.12/Calendar-0.5.12-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.12/Calendar-0.5.12-mac.dmg) |
-| **Photos** | 0.5.9 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.9/Photos-0.5.9-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.9/Photos-0.5.9-mac.dmg) |
+| App | Version | Android | Mac | Linux |
+| --- | --- | --- | --- | --- |
+| **UUOB** | 0.5.9 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.9/UUOB-0.5.9-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.9/UUOB-0.5.9-mac.dmg) | [Download for Linux](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.9/UUOB-0.5.9-amd64.deb) |
+| **Tasks** | 0.5.9 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.9/Tasks-0.5.9-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.9/Tasks-0.5.9-mac.dmg) | [Download for Linux](https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.9/Tasks-0.5.9-amd64.deb) |
+| **Calendar** | 0.5.12 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.12/Calendar-0.5.12-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.12/Calendar-0.5.12-mac.dmg) | [Download for Linux](https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.12/Calendar-0.5.12-amd64.deb) |
+| **Photos** | 0.5.9 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.9/Photos-0.5.9-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.9/Photos-0.5.9-mac.dmg) | [Download for Linux](https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.9/Photos-0.5.9-amd64.deb) |
 
 ## Installing
 
@@ -40,6 +40,15 @@ UUOB on your other devices, whichever of them is on.
 
   `brew upgrade` then follows new versions. The first-open step above still applies.
 
+- **Linux** (Intel/AMD; Ubuntu 24.04, Debian 13 or newer): open the file with your software installer, or
+  install it from a terminal, one file at a time:
+
+  ```bash
+  sudo apt install ./UUOB-0.5.9-amd64.deb
+  ```
+
+  New versions install the same way and keep your data.
+
 ## On a server or a Raspberry Pi
 
 UUOB also runs without a window. One line installs it on Linux (Raspberry Pi OS 12 or Debian 12 and newer,
@@ -63,7 +72,7 @@ uuob autostart on|off    # start by itself when the computer turns on, or only w
 
 ## Updating
 
-Each app updates itself: when a newer version is published here, the app shows an **Update** button.
+On a Mac, each app updates itself: when a newer version is published here, the app shows an **Update** button.
 Every update is signed, and the app checks the signature before installing it.
 
 Version 0.3 changes the code that connects an app (words instead of six digits), so update UUOB and the

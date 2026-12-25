@@ -9,6 +9,10 @@
     "darwin-aarch64": {
       "url": "https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.9/Photos-0.5.9-mac.app.tar.gz",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1VmT2UvdmVxc1c3UndTS3VyWGFiUmh4MVRwTGhITXBPZEZRQXZTOGVzYzVOcWlWTGltdzNDazNVUzh5ejlZeDdsaHFYTUpIQ3FGTktmRlZrYWJEYndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA2OTgzCWZpbGU6UGhvdG9zLTAuNS45LW1hYy5hcHAudGFyLmd6CmZGQlZmWXFtR2h5UmRRa1hONGZjL0E4a0Y3TmZoSnFjR0VoWTdjSVJvZVF6b1lVSHFneG1kNW5odUV1SUZXeWlwRkV3SUxXOC84elBrUFllUzh2NURRPT0K"
+    },
+    "linux-x86_64-deb": {
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.9/Photos-0.5.9-amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1VkVjhlRnhTYVlhVjlWZjhwaE01NWFHL3lUb2dWaWI3NjNGcHpJQ0xqckV4enVNeWRpQllNVzY3Y0krYnl6UnBodmtWcTdFZnlUcE4zdmxBQjBvaXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE0MzY2CWZpbGU6UGhvdG9zLTAuNS45LWFtZDY0LmRlYgpEWk16UlVXeVA1U1hQUndnZW5SNFpvWitMUHVLVWt2SWJkcWtCMU9Sd09oZW1iZkoybnRvWGlJSGh5VWpZT2w5NFl0ZDRCN0RaZTNyYVpRTjJmR0FEUT09Cg=="
     }
   }
 }

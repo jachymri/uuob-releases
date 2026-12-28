@@ -1,18 +1,18 @@
 {
-  "version": "0.5.9",
-  "pub_date": "2026-12-15T03:50:39Z",
+  "version": "0.5.10",
+  "pub_date": "2026-12-28T03:19:58Z",
   "platforms": {
     "android-aarch64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.9/Tasks-0.5.9-arm64.apk",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1lwL0tHOUEzRkd0Y1BUcXU5dUdwc3Z3VHl2MkFVa1FBQ1gvK04xZVgrRWhBWWduRk9UZ01iOUcyZW9MM0dLUmNtblJIYTJ0SFd6TTR5R3RlRUhpbndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA2NDE4CWZpbGU6VGFza3MtMC41LjktYXJtNjQuYXBrCjF2ZXRPVVg4bjZnTVpCRnFrUlJ4S0trL2xGSUtwazFPWGl2STBXUkIzNXgxcS9YcU5ydUEwSjdlQVFLbGFHV0Yvc1lzK0Q0MENXUTNSSlpNa3M0UERRPT0K"
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.10/Tasks-0.5.10-arm64.apk",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1JyNDFhQTVVZmJ3NnNwQ1pMS0cxWU1NNEVvUUNNUnhUc0puUnRPck15b3o0NzFDYWJ2VDk1VlBTOGVUQ1ZPa2lmRitvSk5abC9qMUgyK3Q0WWlxbVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDI3ODc4CWZpbGU6VGFza3MtMC41LjEwLWFybTY0LmFwawpzZlFwaEF1SXRjTHBMQjc2cFZMbFVYZEtBcDJoOXl0TjZxS1RNQVF6K05GSHZYbWxQSldWVGpVSnRmT1dvR3FKVkRKWXl2RGQ1dGRmdkZRNVF2VlNEQT09Cg=="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.9/Tasks-0.5.9-mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1FVZk9qSHRleHFERkdhL1ZiSTVIZk8xWVg0RU1hT0FydzhpU3ptaDFuUXZvUmN1N3BYVGlwVmVZMWVGWFdvVzEvS2pUUEdqZlRoQWo0Yk01UDc4SEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA2NjI0CWZpbGU6VGFza3MtMC41LjktbWFjLmFwcC50YXIuZ3oKakE3UUZuT0hVRnEveWtMUXlzT09PNFhjR0Y5d0RYRU9FWHdQK09FeC9idFJBSzVaNnBmem9QUWZDTW1GZEVWeDVGUms4Zkl1OU1tOGQ0RHo2a0R1QWc9PQo="
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.10/Tasks-0.5.10-mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1I4SnBMUzE5dTRBYm51T3pXY2dQdVcvZWhtSU42OGlLMWVSNVZLR2U4bDN4ZkFzS1NLQzhzcTR5S01NZ0pCNGMzZzk1ZDZRUHNUTDJwR3hDY0FzamdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDI3OTcyCWZpbGU6VGFza3MtMC41LjEwLW1hYy5hcHAudGFyLmd6CkdOemYvU1pIeVBnb1ZEcXlmOEhMOTBKRGdzay9vUmdXdmRHRXdnNjVxZHVkOERlNnMwajczenZlQ0JxbElTR0lhS3NvWUZCVi9lM0QyaGp3YUpRaENRPT0K"
     },
     "linux-x86_64-deb": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.9/Tasks-0.5.9-amd64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2NWYzg3aVJBZ0JLcEpuQzNTamlMOUJpMFRJUVN4RzdUdGQrdjdPcnloUzlqQjNOaGpnS3ZWMHpKVURFU1hZTnJ1OEFEQjcvOWJiRmlIcW1ra05oNHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE0MzY2CWZpbGU6VGFza3MtMC41LjktYW1kNjQuZGViCjZLZjd6ODFpYk5FQWlXT3J3UmxIR05FUnFndW1WdWtST0kzOWNHUk5hdHlDMmlkWTNubmNERUVtUUVoMUxtTFNGenJxcDRRL0N2aDhoSjlyQjZHdUJRPT0K"
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.10/Tasks-0.5.10-amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2ZtWVNnaWRidFFCTTBlKzY2Q29Qdk5Ha2FYaW5aNHkxdkY1RFJoZWprSEFoRUVHUDdmNzNHTUQ4ZmpoZG5BNlozSm5GaXQ4amRUaFRNQ0MwYzdhYndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDI3OTc1CWZpbGU6VGFza3MtMC41LjEwLWFtZDY0LmRlYgprWGFaVmZaR2VQcnBjajV1U1dBUUcrTmd2R3phYnJjUENvMU5DeHd1VWlmR09sbnJMWEQ3ZDY1OGVTQzdKWWVBK2RCcmd4YzZXQWF5NEZqTFNmVE5DZz09Cg=="
     }
   }
 }

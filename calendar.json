@@ -1,18 +1,18 @@
 {
-  "version": "0.5.12",
-  "pub_date": "2026-12-22T00:55:30Z",
+  "version": "0.5.13",
+  "pub_date": "2026-12-28T04:45:40Z",
   "platforms": {
     "android-aarch64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.12/Calendar-0.5.12-arm64.apk",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2JvT2U3d2JjQU9lVC9vNkcvYit6V0sycVdjbkhzcVp2OWYyZW9oOGMxMkkrN3Zwa0FCekVjanNSWXVzYkdOd2h0ekJnanVrSDFuWDVsWUdQQloyTGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTAwNjc3CWZpbGU6Q2FsZW5kYXItMC41LjEyLWFybTY0LmFwawpaOWtTeVVVTktHUk84WDNhQlMyc09TKzkvR3BuZlJMTU9RVkhEdjZRUjhjdzdpRjdYc04vMUlCcWNIa2U5ckVjd1JxeFYxSFVaOXVSYTBzTEtCL21DUT09Cg=="
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.13/Calendar-0.5.13-arm64.apk",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1ZOWndlVE0yNktzWHQyOEtKRzVYYWhPcVNVREVXaWRDMjB6by9tSDlsQ2VjQXExRUROZDJtL015NW12bFBlQ3loOHlsaDZLNWFPYXpDUmY3TnhnNndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDMyNzg5CWZpbGU6Q2FsZW5kYXItMC41LjEzLWFybTY0LmFwawppWndkZlQycWVOaXBoSlg4MGFtUktVWE9GWTJObTlDZUFlbXEvMlVmdHl4aW1pR1BwZHBwcFUwa0dmc0pIL1ZlaDZqRGh1WUxHNlBYOE53QkRUa1ZCQT09Cg=="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.12/Calendar-0.5.12-mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1NGYTErVlpYY2VPWE1aV1BpNkMvN0c0Ylh1cjJ1R3F1YXZXbjNPVlg1cHMwQWFlRkNCUmR0TDc2VVBUSVd2V2ZoK3JOajhsQTFndnpJS2ErQTJFYWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTAwOTE0CWZpbGU6Q2FsZW5kYXItMC41LjEyLW1hYy5hcHAudGFyLmd6CklDM2VVcTg2b1lNTUUrOGNPbVZuWHdhaFc5RmtrWDFpdktYSi93Yit4VFoyRG5zWUx1LzNjWGhTeHBxMVYxc3d1ZG40aDZibDh0dWt1SUlFb3Qya0N3PT0K"
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.13/Calendar-0.5.13-mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV1ZtOC9rS2NxYWFjNGp6a1VROStWcDE2dFpvdDFGZjlTQW9XUlZyQVB2Smh2NURaakd1YkhVRklHdXN4S0YwM2psci9nK0h6dUxvbEYzc3lQSjVrTFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDMzMTEyCWZpbGU6Q2FsZW5kYXItMC41LjEzLW1hYy5hcHAudGFyLmd6CnpOK3lTK2xwVjBMRHBOOXJuM1ZFcDJlSWFGUVFUMkxvcGZrOGRKdTY0cGlUWlZyVGxSWGYvMVk1NlBpUVFZbk9SNG9VUHFOTGNwRnFIN1NhNXhYQkJnPT0K"
     },
     "linux-x86_64-deb": {
-      "url": "https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.12/Calendar-0.5.12-amd64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2U4WWxqSHhaY2RUU2IzY0tlUy94czBiVGtpN1o0QVRqbEFTeEhhaEYxUFBMaFZhUlc1azVWajJCRHd6S1dZcldTK3NTd1pHNzYrZ2k3TmZweXQ1Wmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE0MzY1CWZpbGU6Q2FsZW5kYXItMC41LjEyLWFtZDY0LmRlYgpEVnkyK1c4WE93dTVNdWhaSmg0ZExiMEVPWjVCcnIxMEF6YkpUcEthWXhuaExtWHlmVzhDMEV6akVRZXR3c1BmbWc4bDJ6aUZ0SnI1UVRoYzByR29Cdz09Cg=="
+      "url": "https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.13/Calendar-0.5.13-amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUpKV3dPbkcyV2ZRZC80b2pha0ppb0ZtYVVVZmVvYW9DUkExVm1FWWhVbmt3eEdmeGF0Vm1UWGxHZTVrdEN1VzRDMUpMR0pFaktLM2FXcTZnV3d4TW1mVWN3bk5oQ2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDMzMTE1CWZpbGU6Q2FsZW5kYXItMC41LjEzLWFtZDY0LmRlYgpMSlVHWlkxNWQwWEJqQkovdWpPdjJmbUdCRVhyYjhtVTAzVk9Ma05ZMHpTZi9BQS93M05iZks0bksydlN5ZE9vei90YjdrdVlIeHRkNXBBb2pkQmRBUT09Cg=="
     }
   }
 }

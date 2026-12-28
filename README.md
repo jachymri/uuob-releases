@@ -8,7 +8,7 @@ All of it is open source: [github.com/UUOB](https://github.com/UUOB).
 
 | App | Version | Android | Mac | Linux |
 | --- | --- | --- | --- | --- |
-| **UUOB** | 0.5.9 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.9/UUOB-0.5.9-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.9/UUOB-0.5.9-mac.dmg) | [Download for Linux](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.9/UUOB-0.5.9-amd64.deb) |
+| **UUOB** | 0.5.10 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.10/UUOB-0.5.10-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.10/UUOB-0.5.10-mac.dmg) | [Download for Linux](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.10/UUOB-0.5.10-amd64.deb) |
 | **Tasks** | 0.5.10 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.10/Tasks-0.5.10-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.10/Tasks-0.5.10-mac.dmg) | [Download for Linux](https://github.com/jachymri/uuob-releases/releases/download/tasks-v0.5.10/Tasks-0.5.10-amd64.deb) |
 | **Calendar** | 0.5.12 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.12/Calendar-0.5.12-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.12/Calendar-0.5.12-mac.dmg) | [Download for Linux](https://github.com/jachymri/uuob-releases/releases/download/calendar-v0.5.12/Calendar-0.5.12-amd64.deb) |
 | **Photos** | 0.5.10 | [Download for Android](https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.10/Photos-0.5.10-arm64.apk) | [Download for Mac](https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.10/Photos-0.5.10-mac.dmg) | [Download for Linux](https://github.com/jachymri/uuob-releases/releases/download/photos-v0.5.10/Photos-0.5.10-amd64.deb) |
@@ -44,7 +44,7 @@ UUOB on your other devices, whichever of them is on.
   install it from a terminal, one file at a time:
 
   ```bash
-  sudo apt install ./UUOB-0.5.9-amd64.deb
+  sudo apt install ./UUOB-0.5.10-amd64.deb
   ```
 
   New versions install the same way and keep your data.
@@ -67,8 +67,8 @@ uuob keep on
 uuob autostart on|off    # start by itself when the computer turns on, or only with `uuob run`
 ```
 
-`uuob help` lists the other commands. The program by itself: [ARM (Raspberry Pi)](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.9/uuob-0.5.9-linux-arm64),
-[Intel/AMD](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.9/uuob-0.5.9-linux-amd64).
+`uuob help` lists the other commands. The program by itself: [ARM (Raspberry Pi)](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.10/uuob-0.5.10-linux-arm64),
+[Intel/AMD](https://github.com/jachymri/uuob-releases/releases/download/uuob-v0.5.10/uuob-0.5.10-linux-amd64).
 
 ## Updating
 
